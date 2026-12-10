@@ -1,63 +1,28 @@
 {
   "updated": "2026-11-23",
   "launcher": {
-    "version": "7.7.0",
-    "file": "downloads/BambuBay-Launcher-7.7.0.zip",
+    "version": "7.8.0",
+    "file": "downloads/BambuBay-Launcher-7.8.0.zip",
     "size": "18,9 MB",
     "notes": "Launcher 7.2: Neuer Bereich Capes › Emote Contest – eigene Emotes anderer Spieler an deiner 3D-Figur ansehen und liken; das Team entscheidet, was in den Shop kommt. Dazu flüssiger: Hintergrund mit 60 FPS bei viel weniger Rechenzeit, Dock ohne teure Unschärfe.",
-    "setup": "downloads/Rust-Client-Setup-7.7.0.exe",
+    "setup": "downloads/Rust-Client-Setup-7.8.0.exe",
     "setupSize": "18,9 MB",
-    "sha256": "8482e80438b76dcc464800b2337acd61ac75d9105d2d5407003b4d37778bbb84"
+    "sha256": "836b504aedd129b468eb046d569977291a28d6aa779b0218d55ead5c1c7ad9a0"
   },
   "mod": {
-    "version": "3.24.0",
-    "minecraft": "1.21.4 – 26.3",
-    "file": "downloads/BambuBay-Mod-3.24.0.zip",
-    "size": "88,4 MB",
-    "jar": "downloads/BambuBayClient-3.24.0.jar",
-    "sha1": "2e4176d42103e5a8d96ff28193e4bae5c897f913",
+    "version": "3.25.2",
+    "minecraft": "1.21.11",
+    "file": "downloads/BambuBay-Mod-3.25.2.zip",
+    "size": "14,0 MB",
+    "jar": "downloads/BambuBayClient-3.25.2.jar",
+    "sha1": "a91be910b03191ec95f1c92a59a21a7c25c78fbf",
     "versions": [
-      {
-        "minecraft": "26.3",
-        "min": "26.3",
-        "max": "26.3",
-        "jar": "downloads/BambuBayClient-3.24.0+mc26.3.jar",
-        "sha1": "3dba20910bde61fcbfa8d53952b0c7e6aea8be68"
-      },
-      {
-        "minecraft": "1.21.9-1.21.10",
-        "min": "1.21.9",
-        "max": "1.21.10",
-        "jar": "downloads/BambuBayClient-3.24.0+mc1.21.9-1.21.10.jar",
-        "sha1": "fb2f6b43201ca7e7feeeece64267ceb37d75d0f6"
-      },
-      {
-        "minecraft": "1.21.6-1.21.8",
-        "min": "1.21.6",
-        "max": "1.21.8",
-        "jar": "downloads/BambuBayClient-3.24.0+mc1.21.6-1.21.8.jar",
-        "sha1": "03182dd64380d3353fc759529465159c80d80fcb"
-      },
-      {
-        "minecraft": "1.21.5",
-        "min": "1.21.5",
-        "max": "1.21.5",
-        "jar": "downloads/BambuBayClient-3.24.0+mc1.21.5.jar",
-        "sha1": "9cfa1e3b456edf5c956d6abdb76e3fab93cf1b2b"
-      },
-      {
-        "minecraft": "1.21.4",
-        "min": "1.21.4",
-        "max": "1.21.4",
-        "jar": "downloads/BambuBayClient-3.24.0+mc1.21.4.jar",
-        "sha1": "19ac1401ba827dcc41e31cc2397bdff9fa9a71cf"
-      },
       {
         "minecraft": "1.21.11",
         "min": "1.21.11",
         "max": "1.21.11",
-        "jar": "downloads/BambuBayClient-3.24.0+mc1.21.11.jar",
-        "sha1": "2e4176d42103e5a8d96ff28193e4bae5c897f913"
+        "jar": "downloads/BambuBayClient-3.25.2+mc1.21.11.jar",
+        "sha1": "a91be910b03191ec95f1c92a59a21a7c25c78fbf"
       }
     ]
   },

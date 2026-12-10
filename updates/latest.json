@@ -1,11 +1,11 @@
 {
-  "version": "7.7.0",
+  "version": "7.8.0",
   "notes": "Launcher 7.2: Neuer Bereich Capes \u203a Emote Contest \u2013 eigene Emotes anderer Spieler an deiner 3D-Figur ansehen und liken; das Team entscheidet, was in den Shop kommt. Dazu fl\u00fcssiger: Hintergrund mit 60 FPS bei viel weniger Rechenzeit, Dock ohne teure Unsch\u00e4rfe.",
-  "pub_date": "2026-11-24T19:33:56Z",
+  "pub_date": "2026-12-10T23:48:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNmp4RE5MbmErTTZqUkdMakhSWWU4djdQUnV3RFpNR29MV1plTnA5c09OKys1RmFpTFNTdHZYSTByQm12MFJjbWhzbzE0ZXo3NjQ0cFliRFlKblphUnBCWm5naWkzNnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTQ4ODM2CWZpbGU6UnVzdCBDbGllbnRfNy43LjBfeDY0LXNldHVwLmV4ZQpOL3hjY2l5TExlRGJCS2ZhRE01dnRQOUNURk11OFJIajNsMzQrMVYzSlBYR2RZL1JNN2lzaUViTmhTcTRwY2dsUmdnVVpPc0pWOFFlUEhNOGFwNlJEUT09Cg==",
-      "url": "https://dynxytghg-max.github.io/updates/BambuBay-Launcher-7.7.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNmp4RE5MbmErTTEyWjFaR2ZzVHBxSHZSaHMzNTBnQUVqYmJ4aFAySXZ3eEFVMlIvanE2bTFvK1lxTFdpR3k5R0VXbi9NdXprcjhaVk1KK25WVWlhSDE3NThoSmJybHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ2NTA1CWZpbGU6UnVzdCBDbGllbnRfNy44LjBfeDY0LXNldHVwLmV4ZQpKTXczRWltZ1R5Wkh0dTdBWW9IaW12RXZNTFBFV29LaUxmekkyTE5iUkVtOGllV1dEMmlwWGRFdU9xOUhNYzk5OWdLUmZFVTdmVWg0c1ZRdmZtQ1NBUT09Cg==",
+      "url": "https://dynxytghg-max.github.io/updates/BambuBay-Launcher-7.8.0-setup.exe"
     }
   }
 }
