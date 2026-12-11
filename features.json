@@ -10,19 +10,54 @@
     "sha256": "836b504aedd129b468eb046d569977291a28d6aa779b0218d55ead5c1c7ad9a0"
   },
   "mod": {
-    "version": "3.25.2",
-    "minecraft": "1.21.11",
-    "file": "downloads/BambuBay-Mod-3.25.2.zip",
-    "size": "14,0 MB",
-    "jar": "downloads/BambuBayClient-3.25.2.jar",
-    "sha1": "a91be910b03191ec95f1c92a59a21a7c25c78fbf",
+    "version": "3.25.3",
+    "minecraft": "1.21.4 – 26.3",
+    "file": "downloads/BambuBay-Mod-3.25.3.zip",
+    "size": "88,4 MB",
+    "jar": "downloads/BambuBayClient-3.25.3.jar",
+    "sha1": "553468e9bdfc19e9ccde2c7e620823b6655be018",
     "versions": [
+      {
+        "minecraft": "26.3",
+        "min": "26.3",
+        "max": "26.3",
+        "jar": "downloads/BambuBayClient-3.25.3+mc26.3.jar",
+        "sha1": "2123450e22e1207d15b02bc5f7cb2eef3b538d62"
+      },
+      {
+        "minecraft": "1.21.9-1.21.10",
+        "min": "1.21.9",
+        "max": "1.21.10",
+        "jar": "downloads/BambuBayClient-3.25.3+mc1.21.9-1.21.10.jar",
+        "sha1": "fe60f407f64cd9947abb8a8e658b874e13d2c027"
+      },
+      {
+        "minecraft": "1.21.6-1.21.8",
+        "min": "1.21.6",
+        "max": "1.21.8",
+        "jar": "downloads/BambuBayClient-3.25.3+mc1.21.6-1.21.8.jar",
+        "sha1": "11e4ad4951174001dc4b9384702e6da99386bdc9"
+      },
+      {
+        "minecraft": "1.21.5",
+        "min": "1.21.5",
+        "max": "1.21.5",
+        "jar": "downloads/BambuBayClient-3.25.3+mc1.21.5.jar",
+        "sha1": "77c57fdf11d857850826f19d01631c3d8490ab5d"
+      },
+      {
+        "minecraft": "1.21.4",
+        "min": "1.21.4",
+        "max": "1.21.4",
+        "jar": "downloads/BambuBayClient-3.25.3+mc1.21.4.jar",
+        "sha1": "43bb341f6efe0102711e17adbae16c03aa13fd79"
+      },
       {
         "minecraft": "1.21.11",
         "min": "1.21.11",
         "max": "1.21.11",
-        "jar": "downloads/BambuBayClient-3.25.2+mc1.21.11.jar",
-        "sha1": "a91be910b03191ec95f1c92a59a21a7c25c78fbf"
+        "jar": "downloads/BambuBayClient-3.25.3+mc1.21.11.jar",
+        "sha1": "553468e9bdfc19e9ccde2c7e620823b6655be018"
       }
     ]
   },

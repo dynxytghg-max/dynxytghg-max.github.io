@@ -1,0 +1,51 @@
+/* Rust Client – Unterseiten (Wiki, Support, Konto, Spieler, Admin) im selben Vanilla-Stil wie die Startseite.
+   Wird NACH den eigenen Stilen der Seite geladen und stellt nur Schrift, Farben, Ecken und Knöpfe um,
+   damit die Funktionen der Seiten unverändert bleiben. */
+@font-face { font-family: "Minecraftia"; src: url("fonts/Minecraftia.ttf") format("truetype"); font-display: swap; }
+
+html:root {
+  --night: #0b0c0f;
+  --forest: #17191e;
+  --moss: #1f2228;
+  --leaf: #8b9dc3;
+  --leaf-deep: #5d6a87;
+  --leaf-rgb: 139, 157, 195;
+  --text: #ffffff;
+  --muted: #b9bec9;
+  --dim: #80858f;
+  --line: rgba(0, 0, 0, .9);
+  --line-strong: #000;
+  --font-pixel: "Minecraftia", "Courier New", monospace;
+  --font-body: "Minecraftia", "Courier New", monospace;
+  --font-mono: "Minecraftia", "Courier New", monospace;
+}
+
+/* Alles eckig wie im Spiel */
+*, *::before, *::after { border-radius: 0 !important; }
+body { -webkit-font-smoothing: none; }
+h1, h2, h3 { text-shadow: 2px 2px 0 #2a2a2a; }
+
+/* Knöpfe wie im Spiel (gleiche Klassen wie vorher, nur anderes Aussehen) */
+.btn {
+  border: 2px solid #000 !important;
+  background: #393c44 !important;
+  box-shadow: inset 2px 2px 0 rgba(255, 255, 255, .22), inset -2px -3px 0 rgba(0, 0, 0, .45) !important;
+  color: #fff !important; text-shadow: 2px 2px 0 #2a2a2a;
+  font-family: var(--font-pixel) !important; filter: none !important;
+}
+.btn:hover { background: #4b5263 !important; border-color: #fff !important; transform: none !important; }
+.btn-leaf, .btn.accent, .btn.primary {
+  background: var(--leaf-deep) !important;
+  box-shadow: inset 2px 2px 0 #c3cde3, inset -2px -3px 0 #3d4659 !important;
+  text-shadow: 2px 2px 0 #3d4659;
+}
+.btn-leaf:hover, .btn.accent:hover, .btn.primary:hover { background: var(--leaf) !important; }
+.btn[disabled] { background: #2a2b2f !important; color: #8a8a8a !important; text-shadow: none; }
+
+/* Eingabefelder wie das Textfeld im Spiel */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]), textarea, select {
+  border: 2px solid #a0a0a0 !important; background: #000 !important; color: #fff !important; font-family: var(--font-body) !important;
+}
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):focus, textarea:focus, select:focus {
+  border-color: #fff !important; outline: none; box-shadow: none !important;
+}
