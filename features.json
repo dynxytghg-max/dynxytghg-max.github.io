@@ -7,7 +7,7 @@
     "notes": "Launcher 7.2: Neuer Bereich Capes › Emote Contest – eigene Emotes anderer Spieler an deiner 3D-Figur ansehen und liken; das Team entscheidet, was in den Shop kommt. Dazu flüssiger: Hintergrund mit 60 FPS bei viel weniger Rechenzeit, Dock ohne teure Unschärfe.",
     "setup": "downloads/Rust-Client-Setup-7.8.0.exe",
     "setupSize": "18,9 MB",
-    "sha256": "836b504aedd129b468eb046d569977291a28d6aa779b0218d55ead5c1c7ad9a0"
+    "sha256": "f8ee6f65242b8f3fa9cc7e50ed5a58790640356bc55d0ea0cf2388f9a335b2c9"
   },
   "mod": {
     "version": "3.25.3",
